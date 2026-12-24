@@ -1,6 +1,6 @@
 # Food Delivery Web Application (Work In Progress)
 ## DEPLOYED AT 
-[Deployment](https://bit.ly/3IzQgvP)
+[Deployment](https://fooddelivery.mohdabd.dev)
 ## SHOWCASE
 [Food Delivery App Demo Youtube](https://www.youtube.com/watch?v=Ieu_6uhlZhc)
 ## TO-DO
